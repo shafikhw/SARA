@@ -1,4 +1,4 @@
-# SafeGuard AI — Disaster Support Chatbot
+# SARA —Situational Assessment & Response Agent
 
 A conversational AI assistant for disaster preparedness, real-time safety guidance, and recovery support — focused on **Beirut, Lebanon**.
 
